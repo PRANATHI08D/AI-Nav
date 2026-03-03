@@ -1,0 +1,19 @@
+{
+  "updated_at": "2025-09-12T02:57:36.913271Z",
+  "added_features": [
+    "Fairness-aware scoring adjustment",
+    "Skill-gap analyzer + free course suggestions",
+    "Mentor matching (human + chatbot)",
+    "Government dashboard",
+    "Multi-language support",
+    "Offline-first",
+    "Scalability & Security enhancements"
+  ],
+  "tech_stack": {
+    "frontend": "React Native / Flutter",
+    "backend": "FastAPI (Python)",
+    "db": "PostgreSQL / MongoDB",
+    "ml": "HuggingFace / Indic NLP / LightGBM / PyTorch",
+    "deployment": "Docker + AWS / Kubernetes"
+  }
+}
